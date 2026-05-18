@@ -4,6 +4,9 @@
   "description": "Reusable local ASO optimizer toolkit for iOS App Store metadata research, validation, and reporting.",
   "type": "module",
   "private": true,
+  "bin": {
+    "aso": "./bin/aso.js"
+  },
   "scripts": {
     "collect": "node scripts/collect-source-copy.js",
     "validate": "node scripts/validate-metadata.js",
