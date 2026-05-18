@@ -1,0 +1,9 @@
+keyword,locale,intent,source,competitor,confidence,notes
+sleep timer,en-US,sleep routine,app_copy,,hypothesis,Core feature from app copy
+focus timer,en-US,productivity,app_copy,,hypothesis,Core feature from app copy
+white noise,en-US,relaxing sound,app_store_autocomplete,,evidence-based,Autocomplete evidence should be verified manually
+calm sounds,en-US,relaxing sound,manual,,hypothesis,Manual seed keyword
+сон,ru,sleep routine,app_copy,,hypothesis,Core feature from Russian metadata
+таймер сна,ru,sleep routine,manual,,hypothesis,Manual locale adaptation
+звуки для сна,ru,relaxing sound,app_store_autocomplete,,evidence-based,Autocomplete evidence should be verified manually
+фокус таймер,ru,productivity,app_copy,,hypothesis,Core feature from Russian metadata

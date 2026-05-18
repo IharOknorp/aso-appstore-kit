@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/aso-appstore-kit/app-info.schema.json",
+  "title": "App Info",
+  "type": "object",
+  "required": [
+    "appName",
+    "bundleId",
+    "category",
+    "platform",
+    "locales",
+    "primaryLocale",
+    "features",
+    "audience",
+    "problemsSolved",
+    "competitors",
+    "targetKeywords",
+    "positioning"
+  ],
+  "properties": {
+    "appName": { "type": "string", "minLength": 1 },
+    "bundleId": { "type": "string", "minLength": 1 },
+    "category": { "type": "string", "minLength": 1 },
+    "platform": { "type": "string", "enum": ["iOS", "iPadOS", "watchOS", "macOS", "visionOS"] },
+    "locales": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2 },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "primaryLocale": { "type": "string", "minLength": 2 },
+    "features": { "type": "array", "items": { "type": "string" } },
+    "audience": { "type": "array", "items": { "type": "string" } },
+    "problemsSolved": { "type": "array", "items": { "type": "string" } },
+    "competitors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "appStoreUrl": { "type": "string" },
+          "notes": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "targetKeywords": { "type": "array", "items": { "type": "string" } },
+    "positioning": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": false
+}

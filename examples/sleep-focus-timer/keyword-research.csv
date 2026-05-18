@@ -1,0 +1,12 @@
+keyword,locale,intent,source,competitor,confidence,notes
+sleep timer,en-US,sleep routine,app_copy,,hypothesis,Core feature from product copy
+focus timer,en-US,productivity,app_copy,,hypothesis,Core feature from product copy
+white noise,en-US,relaxing sound,app_store_autocomplete,,evidence-based,Manual autocomplete check required
+calm sounds,en-US,relaxing sound,manual,,hypothesis,Manual seed keyword
+sleep sounds,en-US,relaxing sound,competitor_description,Calm,evidence-based,Competitor positioning mentions sleep sound use cases
+pomodoro,en-US,focus session,manual,,hypothesis,Related productivity term but not primary positioning
+таймер сна,ru,sleep routine,app_copy,,hypothesis,Locale adaptation from source copy
+фокус таймер,ru,productivity,app_copy,,hypothesis,Locale adaptation from source copy
+звуки для сна,ru,relaxing sound,app_store_autocomplete,,evidence-based,Manual autocomplete check required
+белый шум,ru,relaxing sound,manual,,hypothesis,Manual seed keyword
+медитация,ru,wellness,competitor_title,Calm,evidence-based,Broad competitor term; weaker relevance

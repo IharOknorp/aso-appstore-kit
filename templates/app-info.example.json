@@ -1,0 +1,44 @@
+{
+  "appName": "Sleep Focus Timer",
+  "bundleId": "com.example.sleepfocustimer",
+  "category": "Health & Fitness",
+  "platform": "iOS",
+  "locales": ["ru", "en-US"],
+  "primaryLocale": "en-US",
+  "features": [
+    "sleep timer",
+    "focus sessions",
+    "calming sound presets",
+    "simple bedtime routine",
+    "session history"
+  ],
+  "audience": [
+    "people who need help falling asleep",
+    "students and knowledge workers",
+    "users who prefer simple wellness tools"
+  ],
+  "problemsSolved": [
+    "difficulty starting a sleep routine",
+    "distraction during deep work",
+    "need for relaxing background sounds"
+  ],
+  "competitors": [
+    {
+      "name": "Calm",
+      "appStoreUrl": "https://apps.apple.com/app/calm/id571800810",
+      "notes": "Broad meditation and sleep positioning."
+    },
+    {
+      "name": "Sleep Cycle",
+      "appStoreUrl": "https://apps.apple.com/app/sleep-cycle/id320606217",
+      "notes": "Sleep tracking and alarm positioning."
+    }
+  ],
+  "targetKeywords": [
+    "sleep timer",
+    "focus timer",
+    "white noise",
+    "relaxing sounds"
+  ],
+  "positioning": "A lightweight timer for sleep routines, focus sessions, and calming sound presets."
+}

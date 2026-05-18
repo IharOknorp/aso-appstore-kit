@@ -1,0 +1,7 @@
+{
+  "appAppleId": "1234567890",
+  "keyId": "ABC123DEFG",
+  "issuerId": "00000000-0000-0000-0000-000000000000",
+  "apiKeyPath": ".private/AuthKey_ABC123DEFG.p8",
+  "dryRun": true
+}

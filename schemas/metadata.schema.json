@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/aso-appstore-kit/metadata.schema.json",
+  "title": "App Store Metadata",
+  "type": "object",
+  "required": ["locale", "name", "subtitle", "keywords", "promotionalText", "description", "whatsNew"],
+  "properties": {
+    "locale": { "type": "string", "minLength": 2 },
+    "name": { "type": "string", "maxLength": 30 },
+    "subtitle": { "type": "string", "maxLength": 30 },
+    "keywords": { "type": "string", "maxLength": 100 },
+    "promotionalText": { "type": "string", "maxLength": 170 },
+    "description": { "type": "string", "maxLength": 4000 },
+    "whatsNew": { "type": "string", "maxLength": 4000 },
+    "privacyUrl": { "type": "string" },
+    "supportUrl": { "type": "string" },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": false
+}

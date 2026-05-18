@@ -1,0 +1,52 @@
+{
+  "appName": "Sleep Focus Timer",
+  "bundleId": "com.example.sleepfocustimer",
+  "category": "Health & Fitness",
+  "platform": "iOS",
+  "locales": ["ru", "en-US"],
+  "primaryLocale": "en-US",
+  "features": [
+    "sleep timer",
+    "focus sessions",
+    "calming sound presets",
+    "white noise",
+    "session history"
+  ],
+  "audience": [
+    "people building a bedtime routine",
+    "knowledge workers who need quiet focus",
+    "users who want calming sounds without a complex meditation app"
+  ],
+  "problemsSolved": [
+    "starting a consistent sleep routine",
+    "reducing distractions during focused work",
+    "playing calming sound presets for rest or concentration"
+  ],
+  "competitors": [
+    {
+      "name": "Calm",
+      "appStoreUrl": "https://apps.apple.com/app/calm/id571800810",
+      "notes": "Competitor positioning includes sleep, meditation, and relaxation."
+    },
+    {
+      "name": "Sleep Cycle",
+      "appStoreUrl": "https://apps.apple.com/app/sleep-cycle/id320606217",
+      "notes": "Competitor positioning includes sleep tracking and alarm workflows."
+    },
+    {
+      "name": "Forest",
+      "appStoreUrl": "https://apps.apple.com/app/forest-focus-for-productivity/id866450515",
+      "notes": "Competitor positioning includes focus and productivity."
+    }
+  ],
+  "targetKeywords": [
+    "sleep timer",
+    "focus timer",
+    "white noise",
+    "calm sounds",
+    "таймер сна",
+    "звуки для сна",
+    "фокус таймер"
+  ],
+  "positioning": "A lightweight iOS timer for sleep routines, focus sessions, and calming sound presets."
+}
