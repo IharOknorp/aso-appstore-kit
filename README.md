@@ -10,6 +10,7 @@ Requires Node.js 18+.
 
 ```bash
 npm install
+npm link
 ```
 
 There are no runtime dependencies.
@@ -17,15 +18,39 @@ There are no runtime dependencies.
 ## Commands
 
 ```bash
+npm run init -- ../path-to-app
 npm run collect -- ../path-to-app
 npm run validate -- ./examples/sleep-focus-timer
 npm run report -- ./examples/sleep-focus-timer
 npm run upload:dry -- ./examples/sleep-focus-timer
 ```
 
+After `npm link`, the same commands are available through the `aso` binary:
+
+```bash
+aso init ../path-to-app
+aso collect ../path-to-app
+aso validate ../path-to-app/aso
+aso report ../path-to-app/aso
+aso upload:dry ../path-to-app/aso
+```
+
+## Reusing Across Projects
+
+Keep this toolkit as one central checkout and create an `aso/` workspace inside each app project:
+
+```bash
+aso init ../my-ios-app
+aso collect ../my-ios-app
+aso validate ../my-ios-app/aso
+aso report ../my-ios-app/aso
+```
+
+`aso init` creates starter files from `templates/`. It does not overwrite existing files unless you pass `--force`.
+
 ## Project Data
 
-An app workspace should contain:
+An app ASO workspace should contain:
 
 - `app-info.json`: product, audience, competitors, positioning, locales, and seed keywords.
 - `keyword-research.csv`: keyword evidence and confidence.

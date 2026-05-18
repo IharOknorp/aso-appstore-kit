@@ -8,6 +8,7 @@ const root = join(__dirname, "..");
 const [command, ...args] = process.argv.slice(2);
 
 const commands = {
+  init: { script: "scripts/init-project.js", args: [] },
   collect: { script: "scripts/collect-source-copy.js", args: [] },
   validate: { script: "scripts/validate-metadata.js", args: [] },
   report: { script: "scripts/generate-report.js", args: [] },
@@ -38,6 +39,7 @@ function printHelp() {
   console.log(`Usage: aso <command> <path>
 
 Commands:
+  init         Create an aso/ workspace in an app project
   collect      Collect source copy into <app>/aso/source-copy.md
   validate     Validate metadata and keyword research
   report       Generate report.{locale}.md files
@@ -45,6 +47,7 @@ Commands:
   upload       Reserved non-dry upload path
 
 Examples:
+  aso init ../path-to-app
   aso collect ../path-to-app
   aso validate ./examples/sleep-focus-timer
   aso report ./examples/sleep-focus-timer
